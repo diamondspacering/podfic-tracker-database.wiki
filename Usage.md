@@ -8,15 +8,13 @@ In many places, if you enter incorrect/incomplete data, it may crash the applica
 
 ## Overview
 
-[screenshots + videos, subsections]
+[screenshots, subsections]
 
 Most things should be self-explanatory. I've included a few video tutorials for basic functions - adding podfics/recording sessions/events/podficcers. (also VT)
 
-[TODO: actually make those]
-
 [explain inline edit vs. full edit]
 
-[explain chapters, sections, recording sessions]
+[explain podfics, chapters, sections, recording sessions, events, podficcers, vt]
 
 ### Posting
 
@@ -50,7 +48,7 @@ There's a couple of metadata fields that aren't shown in the podfic form but are
 
 #### Mapping
 
-When asking to "map" relationships/fandoms/characters, this is asking if you want to provide a different name to be displayed and used for these AO3 tags - often useful for very long tag names or if you want to use a smushname for a ship. The original tag will not be displayed anywhere in the application, only what you enter for the mapped name. Every time you pull the metadata for a fic with this tag, it will automatically use your mapped name.
+When asking to "map" relationships/fandoms/characters, this is asking if you want to provide a different name to be displayed and used for these AO3 tags - often useful for very long tag names or if you want to use a smushname for a ship. The original tag will not be displayed anywhere in the application, only what you enter for the mapped name. Every time you pull the metadata for a fic with this tag, it will automatically use your mapped name. This is also useful for fandoms that have multiple tags; if you set the same mapped name for multiple tags, they'll automatically go under that same fandom.
 
 #### Fandom categories
 
